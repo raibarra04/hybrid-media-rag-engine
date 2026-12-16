@@ -1,0 +1,27 @@
+# Environment & secrets 
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs & local database artifacts
+*.log
+*.sqlite3
+*.db
+
+# Terraform state, caches & local variable files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
